@@ -2,7 +2,7 @@
 
 [1] X. Tan, C. Hu, G. Cao, Q. Wei, W. Li, and B. Han, “Fixed-time antidisturbance consensus tracking for nonlinear multiagent systems with matching and mismatching disturbances,” *IEEE/CAA Journal of Automatica Sinica*, vol. 11, pp. 1410–1423, Jun. 2024.
 
-[2] F. Jia, J. Huang, and X. He, “Predefined-time fault-tolerant control for a class of nonlinear systems with actuator faults and unknown mismatched disturbances,” *IEEE Transactions on Automation Science and Engineering*, vol. 21, pp. 3801–3815, Jul. 2024.
+[2] D. Cui, M. Chadli, and Z. Xiang, “Fuzzy fault-tolerant predefinedtime control for switched systems: A singularity-free method,” IEEE Transactions on Fuzzy Systems, vol. 32, pp. 1223–1232, Mar. 2024.
 
 # Description
 
